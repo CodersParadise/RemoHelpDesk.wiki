@@ -1,2 +1,2 @@
 Remote Help Desk is developed by two Students.
-This is a school project is constantly improved.
+This is a school project that is constantly improved.
