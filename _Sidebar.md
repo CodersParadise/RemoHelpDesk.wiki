@@ -1,3 +1,3 @@
 Home
-Server Setup
+[Server Setup](https://github.com/CodersParadise/RemoHelpDesk/wiki/ServerSetup)
 About
