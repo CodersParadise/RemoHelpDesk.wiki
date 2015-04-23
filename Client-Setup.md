@@ -1,0 +1,3 @@
+- Start the RemoHDClient
+- Enter the Server IP-Address
+- Click on the "Connect"-Button
